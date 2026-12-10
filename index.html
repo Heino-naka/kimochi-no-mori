@@ -52,6 +52,9 @@ h2,h3{text-wrap:balance}
 .bar h1{font-size:22px;font-weight:900;letter-spacing:.06em}
 .bar .back{background:rgba(255,255,255,.16);color:#fff;border-radius:999px;padding:8px 18px;font-weight:700;font-size:16px;min-height:44px}
 .bar .back[hidden]{display:none}
+.bar .isl{background:rgba(255,255,255,.16);color:#fff;border-radius:999px;padding:8px 18px;font-weight:700;font-size:16px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap}
+.bar .isl:hover{background:rgba(255,255,255,.28)}
+.bar .back:not([hidden])~.isl{display:none}
 .bar{flex-wrap:wrap}
 .snds{display:flex;gap:8px;flex:none}
 .bar .snd{background:rgba(255,255,255,.16);color:#fff;border-radius:999px;padding:8px 16px;font-weight:700;font-size:15px;min-height:44px;flex:none}
@@ -150,6 +153,7 @@ details ul{margin:8px 0 14px;padding-left:1.3em;font-size:16px;line-height:1.8}
   .bar{gap:8px 10px;padding:8px 12px}
   .bar h1{font-size:19px}
   .bar .back{padding:6px 12px;font-size:14px;min-height:40px}
+  .bar .isl{padding:6px 12px;font-size:14px;min-height:40px}
   .bar .snd{padding:6px 12px;font-size:13px;min-height:40px}
   .snds{gap:6px;margin-left:auto}
   .dots{order:3;width:100%;margin-left:0;justify-content:flex-start;gap:4px}
@@ -189,6 +193,7 @@ body{line-break:strict;word-break:normal;word-break:auto-phrase;overflow-wrap:an
 <body>
 <header class="bar">
   <button class="back" id="back" hidden>← 森へもどる</button>
+  <a class="isl" id="isl" href="https://heino-naka.github.io/asobi-jima/?back=1">🏝️ あそび島へ</a>
   <h1>気もちの森</h1>
   <div class="dots" id="dots"></div>
   <div class="snds"><button class="snd" id="bgmBtn" aria-pressed="true">♪ おんがく：あり</button><button class="snd" id="sfxBtn" aria-pressed="true">こうかおん：あり</button></div>
