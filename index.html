@@ -808,7 +808,7 @@ function draw(){
   }
   if(S.step===2){
     const fr = ep.frame || (S.picked.length>1 ? `${ep.name}が​「${S.picked[0]}」と​「${S.picked[1]}」の​気もちに​なったのは、` : `${ep.name}が​${EMO[main].f}のは、`);
-    p += `<p class="kicker">3　わけを考える</p><p class="q">どうして​そうなったのかな？​文を​かんせいさせよう。</p>
+    p += `<p class="kicker">3　わけを考える</p><p class="q">どうして​そうなったのかな？​下から​「わけ」を​えらんで、​文を​かんせいさせよう。</p>
       <p class="frame">${fr}<u>${S.ok?ep.reasons[ep.ok].replace(/から$/,''):'　'}</u>から。</p><div class="opts">`;
     ep.reasons.forEach((t,n)=>{ p += `<button class="opt ${S.ok&&n===ep.ok?'on':S.rOff[n]?'off':''}" data-reason="${n}" ${S.ok||S.rOff[n]?'disabled':''}>${t}</button>`; });
     p += `</div>`;
@@ -825,8 +825,8 @@ function draw(){
     if(S.ok) p += `<button class="go" data-next>つぎへ</button>`;
   }
   if(S.step===4){
-    p += `<p class="kicker">5　声をかける</p><p class="q">もし​あなたが​こうしたら、​${ep.name}は​どうなるかな？</p>
-      <p class="lead">ひとつ​えらぶと、​${ep.name}の​ようすが​かわります。​いくつ​ためしてもいいよ。</p><div class="opts">`;
+    p += `<p class="kicker">5　声をかける</p><p class="q">${ep.name}に、​どんな​声を​かけて​あげる？</p>
+      <p class="lead">声かけを​ひとつ​えらんでね。​えらんだ​声かけで、​${ep.name}の​ようすが​かわります。​いくつ​ためしてもいいよ。</p><div class="opts">`;
     ep.voices.forEach((v,n)=>{ p += `<button class="opt ${S.vNow===n?'on':''}" data-voice="${n}">${v.t}${S.vTried[n]&&v.best?' <span class="star">★</span>':''}</button>`; });
     p += `</div>`;
     if(S.vNow>=0){ const v = ep.voices[S.vNow];
